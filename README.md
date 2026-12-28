@@ -4,7 +4,7 @@
 EILCO Calais (ING3) • Former CPGE TSI • TOEIC 905/990 (C1 Advanced)  
 Location: France (Open to Switzerland, Luxembourg, Belgium, Remote)
 
-[3D Portfolio](https://portfolio-mauve-mu-9tkdwyzqpa.vercel.app) • [LinkedIn](https://www.linkedin.com/in/badroudine-bacar/) • [Email](mailto:badroudinebacar@gmail.com) • [ResumeSquad Live](https://resume-squad.vercel.app) • [Guess-What Live](https://guess-what-etj1.vercel.app)
+[3D Portfolio](https://portfolio-mauve-mu-9tkdwyzqpa.vercel.app) • [LinkedIn](https://www.linkedin.com/in/badroudine-bacar/) • [Email](mailto:badroudinebacar@gmail.com) • [Guess-What Live](https://guess-what-etj1.vercel.app)
 
 ---
 
@@ -36,12 +36,6 @@ Location: France (Open to Switzerland, Luxembourg, Belgium, Remote)
 - Achieved **6.37% EER / 0.9842 AUC** (clean) and **0.9850 AUC** under H.264 CRF 32 + AAC 64 kbps compression; ONNX INT8 quantization reduced CPU P95 latency by **75%** and model size by **60%**.
 - Includes Grad-CAM / Mel-spectrogram XAI overlays, MLflow experiment tracking, Dockerized FastAPI (REST + WebSocket), and a React/Vite dashboard.
 - *Stack:* Python, PyTorch, WavLM, ONNX Runtime, MLflow, FastAPI, Docker, React.
-
-### [ResumeSquad AI](https://github.com/badroudine-bacar/ResumeSquad) — [Live App](https://resume-squad.vercel.app)
-**Asynchronous multi-agent career copilot for ATS analysis and hallucination-free resume tailoring.**
-- Coordinates 4 specialized agents (`JobParser`, `Strategist`, `Tailor`, `Critic`) with an automated *LLM-as-a-Judge* feedback loop and Pydantic v2 constrained decoding.
-- Compiles tailored LaTeX/PDF application packages with integrated Supabase CRM tracking and GitHub Actions CI.
-- *Stack:* Python 3.12, FastAPI, Gemini 2.5 Flash, Pydantic v2, Next.js 15, Supabase, Docker, LaTeX.
 
 ### [MLOps Churn Project](https://github.com/badroudine-bacar/mlops-churn-project)
 **End-to-end containerized MLOps pipeline for customer churn prediction.**
