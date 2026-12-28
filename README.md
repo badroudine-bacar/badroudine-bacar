@@ -4,7 +4,7 @@
 EILCO Calais (ING3) • Former CPGE TSI • TOEIC 905/990 (C1 Advanced)  
 Location: France (Open to Switzerland, Luxembourg, Belgium, Remote)
 
-[3D Portfolio](https://portfolio-etj1.vercel.app) • [LinkedIn](https://www.linkedin.com/in/badroudine-bacar/) • [Email](mailto:badroudinebacar@gmail.com) • [ResumeSquad Live](https://resume-squad.vercel.app) • [Guess-What Live](https://guess-what-etj1.vercel.app)
+[3D Portfolio](https://portfolio-mauve-mu-9tkdwyzqpa.vercel.app) • [LinkedIn](https://www.linkedin.com/in/badroudine-bacar/) • [Email](mailto:badroudinebacar@gmail.com) • [ResumeSquad Live](https://resume-squad.vercel.app) • [Guess-What Live](https://guess-what-etj1.vercel.app)
 
 ---
 
@@ -71,7 +71,7 @@ Location: France (Open to Switzerland, Luxembourg, Belgium, Remote)
 
 ## Contact
 
-- 3D Portfolio: [portfolio-etj1.vercel.app](https://portfolio-etj1.vercel.app)
+- 3D Portfolio: [portfolio-mauve-mu-9tkdwyzqpa.vercel.app](https://portfolio-mauve-mu-9tkdwyzqpa.vercel.app)
 - LinkedIn: [linkedin.com/in/badroudine-bacar](https://www.linkedin.com/in/badroudine-bacar/)
 - GitHub: [github.com/badroudine-bacar](https://github.com/badroudine-bacar)
 - Email: [badroudinebacar@gmail.com](mailto:badroudinebacar@gmail.com)
