@@ -2,7 +2,7 @@
 
 **AI & Machine Learning Engineering Student (MSc / Bac+5)**  
 EILCO Calais (ING3) • Former CPGE TSI • TOEIC 905/990 (C1 Advanced)  
-Location: France (Open to Switzerland, Luxembourg, Belgium, Remote)
+Location: France (Open to Europe)
 
 [3D Portfolio](https://portfolio-mauve-mu-9tkdwyzqpa.vercel.app) • [LinkedIn](https://www.linkedin.com/in/badroudine-bacar/) • [Email](mailto:badroudinebacar@gmail.com) • [Guess-What Live](https://guess-what-etj1.vercel.app)
 
